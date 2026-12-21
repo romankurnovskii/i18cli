@@ -37,7 +37,7 @@ jobs:
         uses: changesets/action@v2
         with:
           github-token: ${{ secrets.TOKEN_PR }}
-          publish-script: pnpm run build && npm run release
+          publish-script: npm run release
         env:
           GITHUB_TOKEN: ${{ secrets.TOKEN_PR }}
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
