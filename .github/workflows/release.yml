@@ -40,5 +40,3 @@ jobs:
           publish-script: npm run release
         env:
           GITHUB_TOKEN: ${{ secrets.TOKEN_PR }}
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
-          NPM_CONFIG_PROVENANCE: true
